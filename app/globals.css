@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+:root {
+  --ring: 189 100% 50%;
+  --background: #0A0F1C;
+  --card: #1E293B;
+  --surface: #334155;
+  --accent: #00D2FF;
+  --text-primary: #FFFFFF;
+  --text-muted: #94A3B8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: inherit;
+  background-color: #0A0F1C;
+  color: #FFFFFF;
+}
+
+/* Scrollbar styling for dark theme */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0A0F1C;
+}
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 3px;
+}
